@@ -58,6 +58,6 @@ Build enterprise-grade AI systems that help businesses automate repetitive work,
 
 ## Connect
 
-- LinkedIn: https://linkedin.com/in/YOUR-LINKEDIN
+- LinkedIn: [https://linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/danish-azam-671052425/)
 - Website: Coming Soon
 - Email: nexopsisai@gmail.com
